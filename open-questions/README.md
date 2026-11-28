@@ -16,3 +16,9 @@ Initial research questions, not conclusions:
 - Is the transfer of persistence responsibility an identifiable event, a gradual process, or both depending on the reproductive mode?
 - Which inherited regulatory mechanisms are active at arrival and which emerge later?
 - How do multicellular budding, fragmentation, colonial organisation and symbiosis challenge the proposed boundary?
+
+## Learning the world
+
+- How can inherited, maturation-dependent, individually learned and socially transmitted capabilities be distinguished operationally?
+- Which measures of task complexity, ecological competence and external provisioning explain variation in developmental duration across organisms?
+- Under what conditions does protected development enable additional management capacity rather than merely sustaining growth?

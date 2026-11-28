@@ -1,5 +1,11 @@
 # Change log
 
+## v0.2 — research material addition, 2026-11-28
+
+- Add an Arrival research note on childhood, learning and development of operational autonomy.
+- Record the proposed relation to protected developmental environments and the complexity–duration hypothesis, with comparative biological references and open questions.
+- Keep the operation manual and its principle numbering unchanged.
+
 ## v0.2 — 2026-11-28
 
 - Add Chapter 0: Arrival of the Instance and a dedicated research folder.

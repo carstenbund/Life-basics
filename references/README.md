@@ -11,3 +11,11 @@ Collect scientific literature and other sources with bibliographic metadata, DOI
 - **A5.** OpenStax, *Biology 2e*, [43.1 Reproduction Methods](https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods). Textbook: multiple sexual and asexual reproductive modes, including budding and fragmentation.
 
 These sources support specific biological descriptions, not the proposed Manager Model or transfer-of-responsibility abstraction. Initial source check: 2026-11-28.
+
+## Development of the Manager: learning the world
+
+- **A6.** [The importance of the altricial–precocial spectrum for social complexity in mammals and birds — a review](https://doi.org/10.1186/s12983-016-0185-6) (2016/2017). Review of developmental modes and their potential relationship to social complexity.
+- **A7.** [Extended parental provisioning and variation in vertebrate brain sizes](https://doi.org/10.1371/journal.pbio.3002016) (2023). Comparative research on parental provisioning, brain growth and ecological skill acquisition.
+- **A8.** [The Origins of Social Knowledge in Altricial Species](https://pmc.ncbi.nlm.nih.gov/articles/PMC8455097/) (2020). Review of the role of caregivers in social learning.
+
+Source summaries checked 2026-11-28. These sources do not establish a universal complexity–childhood-duration law or validate the Manager Model.

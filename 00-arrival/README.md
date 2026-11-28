@@ -27,6 +27,7 @@ The three aspects need not coincide in time. Arrival is a proposed conceptual bo
 ## Initial material
 
 - [Biological implementations and boundary cases](biological-implementations.md)
+- [Learning the world: development of the Manager](learning-the-world.md)
 - [Sources](../references/README.md)
 - [Open questions](../open-questions/README.md)
 - [Manager Principle](../02-manager/README.md)
