@@ -12,6 +12,7 @@ Start with [the operation manual](manual/operation-manual.md). It is a working d
 
 | Folder | Subject |
 |---|---|
+| [00-arrival](00-arrival/README.md) | Instantiation and transfer of responsibility for persistence |
 | [01-existence](01-existence/README.md) | Existence and persistence |
 | [02-manager](02-manager/README.md) | Regulation and self-maintenance |
 | [03-dependencies](03-dependencies/README.md) | Dependency and autonomy |
@@ -27,4 +28,4 @@ Supporting material: [observations](observations/README.md), [references](refere
 
 ## Status
 
-Initial working draft, v0.1, 2026-11-28. The principles are provisional; their order is an editorial arrangement, not a demonstrated hierarchy or universal evolutionary sequence. No external scientific sources have yet been collected or verified for this repository.
+Working draft, v0.2, 2026-11-28. The principles are provisional; their order is an editorial arrangement, not a demonstrated hierarchy or universal evolutionary sequence. Initial biological references for the arrival chapter are recorded in [references](references/README.md); other principles have not yet undergone literature review.

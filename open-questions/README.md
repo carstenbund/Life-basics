@@ -9,3 +9,10 @@ Initial research questions, not conclusions:
 - What would count as evidence against the proposed accumulated coherence principle?
 - Under what conditions does regulation become anticipation, and what evidence would support a relation to consciousness?
 - How should boundary cases such as viruses be classified without presupposing an answer?
+
+## Arrival of the instance
+
+- What operational criteria distinguish a newly arrived organism from a new cell within an existing organism?
+- Is the transfer of persistence responsibility an identifiable event, a gradual process, or both depending on the reproductive mode?
+- Which inherited regulatory mechanisms are active at arrival and which emerge later?
+- How do multicellular budding, fragmentation, colonial organisation and symbiosis challenge the proposed boundary?
