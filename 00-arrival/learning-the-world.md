@@ -44,3 +44,7 @@ Question: How much of the capacity required for survival is inherited, and how m
 ## Result
 
 Elaborates the existing Arrival and Manager principles; no new universal principle is established. See [references](../references/README.md) and [open questions](../open-questions/README.md).
+
+## Parallel species path
+
+Record taxon-specific implementations and within-species variation in [Species and Individual Variation](../species/README.md), not as additional universal principles. Cross-taxon comparisons can test the complexity–duration hypothesis.

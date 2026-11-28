@@ -1,5 +1,11 @@
 # Change log
 
+## v0.2 — parallel species path, 2026-11-28
+
+- Add a separate species and individual variation collection with taxon index, reusable profiles, individual observation template and comparison area.
+- Link Encyclopedia of Life and Animal Diversity Web as external reference resources.
+- Link the Learning the World hypothesis to the parallel comparative research path; leave the manual unchanged.
+
 ## v0.2 — research material addition, 2026-11-28
 
 - Add an Arrival research note on childhood, learning and development of operational autonomy.

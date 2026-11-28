@@ -19,3 +19,10 @@ These sources support specific biological descriptions, not the proposed Manager
 - **A8.** [The Origins of Social Knowledge in Altricial Species](https://pmc.ncbi.nlm.nih.gov/articles/PMC8455097/) (2020). Review of the role of caregivers in social learning.
 
 Source summaries checked 2026-11-28. These sources do not establish a universal complexity–childhood-duration law or validate the Manager Model.
+
+## Species encyclopedias and comparative discovery
+
+- **S1.** [Encyclopedia of Life](https://eol.org/). Broad biodiversity aggregator; [Dynamic Hierarchy](https://eol.org/docs/eol-dynamic-hierarchy) describes taxonomic reconciliation and trait queries. [Structured trait data and provenance](https://eol.org/docs/what-is-eol/whats-new). Consult original providers and distinguish inferred from observed traits. See also [Smithsonian National Museum of Natural History EOL project](https://naturalhistory.si.edu/research/eol).
+- **S2.** [Animal Diversity Web — About](https://animaldiversity.org/about/). University of Michigan animal natural history encyclopedia. Accounts include student-authored material; the site explicitly cautions that accuracy is not guaranteed. Use as a discovery source and verify claims as needed.
+
+Source descriptions checked 2026-11-28. These are discovery and reference resources, not evidence for the Manager Model itself.

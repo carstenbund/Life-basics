@@ -24,6 +24,8 @@ Start with [the operation manual](manual/operation-manual.md). It is a working d
 | [09-manager-expansion](09-manager-expansion/README.md) | Expanded regulatory capacities |
 | [10-open-condition](10-open-condition/README.md) | Evolution, contingency and failure |
 
+Parallel research path: [Species and individual variation](species/README.md) — comparative implementations of the principles, linked to external species encyclopedias.
+
 Supporting material: [observations](observations/README.md), [references](references/README.md), [open questions](open-questions/README.md), [methodology](methodology/README.md), [change log](CHANGELOG.md).
 
 ## Status
