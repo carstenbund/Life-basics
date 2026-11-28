@@ -1,5 +1,11 @@
 # Change log
 
+## v0.2 — Existence research material, 2026-11-28
+
+- Record the reviewed cross-domain bridges under 01-existence, with a source register distinguishing author excerpts and assistant synthesis.
+- Organise the material into existence/coherence, persistence, provided conditions, maintenance/dependency, recursive enablement, symbolic mediation and cross-domain comparison.
+- Flag the original assistant-authored manual paragraph as under review in the chapter index. Leave the Operation Manual and existing principle numbering unchanged. No new principles or empirical findings asserted.
+
 ## v0.2 — parallel species path, 2026-11-28
 
 - Add a separate species and individual variation collection with taxon index, reusable profiles, individual observation template and comparison area.
