@@ -1,0 +1,11 @@
+# Open questions
+
+Initial research questions, not conclusions:
+
+- What is the minimum functional description of a Manager across different forms of life? How can it be distinguished from a mere description of a system's persistence?
+- How do dormant stages, sterile organisms and programmed cell death constrain the scope of the persistence principle?
+- When can persistence at one level of organisation conflict with persistence at another?
+- How can surplus be distinguished from the resources required for uncertain future maintenance?
+- What would count as evidence against the proposed accumulated coherence principle?
+- Under what conditions does regulation become anticipation, and what evidence would support a relation to consciousness?
+- How should boundary cases such as viruses be classified without presupposing an answer?
